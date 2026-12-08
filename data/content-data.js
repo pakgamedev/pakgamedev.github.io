@@ -14,6 +14,17 @@ window.__PAK_CONTENT__ =
       "desc": "Official community-run game awards celebrating the best Pakistani games of the year."
     },
     {
+      "id": "news-111",
+      "type": "news",
+      "category": "ANNOUNCEMENT",
+      "title": "Pakistan Game Awards Nominations",
+      "date": "9th December, 2026",
+      "dateISO": "2026-12-09",
+      "image": "files/awards-nominations-reveal-2026.png",
+      "url": "awards",
+      "desc": "Watch the nominations reveal live on Wednesday, Dec 9 at 9PM."
+    },
+    {
       "id": "news-110",
       "type": "news",
       "category": "FEATURED",
